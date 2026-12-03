@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CODExACS Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, plain, trustworthy legal page for players and organizers.
+   IDEA: a well-set printed policy sheet under the CODExACS shield colours.
+   PICTURE: a deep-red masthead band with a summary table of what is and is never read.
+   COLOUR and TYPE: CODEx dark red #5a080c, white, ink; Poppins for titles, Inter for text.
+   LAYOUT: masthead band, summary table, one reading column with section links. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#140405);--ink:light-dark(#1b1214,#f3e9ea);--soft:light-dark(#5c4b4e,#c9b6b9);--line:light-dark(#ecdfe1,#3a1a1e);--red:#5a080c;--accent:light-dark(#b3121c,#ff6b72)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--red);color:#fff;padding:clamp(32px,5vw,64px) max(5vw,16px)}
+header .in,main,.links{max-width:780px;margin:0 auto}
+h1{font:700 clamp(32px,5vw,46px)/1.05 Poppins,sans-serif;margin:0 0 10px;text-wrap:balance}
+header p{margin:0;color:#f6d9db;max-width:60ch}
+.links{display:flex;flex-wrap:wrap;gap:6px 18px;padding:14px max(5vw,16px);font-size:14px}
+.links a{color:var(--accent);text-decoration:none}
+main{padding:8px max(5vw,16px) 64px}
+h2{font:700 22px/1.2 Poppins,sans-serif;margin:40px 0 10px}
+p,li{max-width:70ch}
+ul{padding-left:20px}
+li{margin:4px 0}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-weight:600}
+.no td{color:var(--soft)}
+.small{color:var(--soft);font-size:14px}
+a{color:var(--accent)}
+html{scroll-padding-top:24px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header><div class="in">
+  <h1>CODExACS Privacy Policy</h1>
+  <p>CODExACS checks that a player's phone is safe to use in an esports match. It reads phone security settings and a fixed list of named apps, only when the player takes part in a check, and shows the result to the tournament organizer. It never reads messages, photos, files, passwords, contacts or game data.</p>
+</div></header>
+
+<nav class="links scroll" aria-label="Sections">
+  <a href="#summary">Summary</a><a href="#collect">What we collect</a><a href="#use">How we use it</a>
+  <a href="#share">Who sees it</a><a href="#keep">How long</a><a href="#rights">Your rights</a><a href="#contact">Contact</a>
+</nav>
+
+<main>
+<p class="small">Effective 3 December 2026. Applies to the CODExACS app for Android and iPhone.</p>
+
+<h2 id="summary">Summary</h2>
+<table class="stack">
+  <thead><tr><th>What</th><th>Read by CODExACS?</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td>Player name and PUBG character ID you type in</td><td>Yes</td><td>So the organizer knows whose phone was checked</td></tr>
+    <tr><td>Phone security state (root, jailbreak, emulator, debugging, developer settings, connected controllers, screen casting, apps drawing over the screen)</td><td>Yes, during a check</td><td>To detect cheating tools</td></tr>
+    <tr><td>Whether specific named apps are installed (cheat, root, cloner and key-mapper tools, and the PUBG game itself with its version and signature)</td><td>Yes, from a fixed list only</td><td>To detect cheating tools and modified games</td></tr>
+    <tr><td>A one-way scrambled phone identifier and the phone model</td><td>Yes</td><td>To spot one phone used by several players, and enforce bans</td></tr>
+    <tr><td>Google Play Integrity result (Android)</td><td>Yes</td><td>Google's confirmation that the phone and app are genuine</td></tr>
+    <tr class="no"><td>Messages, photos, files, contacts, passwords, location, microphone, camera</td><td>Never</td><td></td></tr>
+    <tr class="no"><td>Anything inside PUBG or any other app, or a full list of your apps</td><td>Never</td><td></td></tr>
+    <tr class="no"><td>Advertising or tracking across other apps and websites</td><td>Never</td><td></td></tr>
+  </tbody>
+</table>
+
+<h2 id="collect">What we collect</h2>
+<ul>
+  <li><strong>Players:</strong> the name and PUBG character ID you enter when you join a tournament or run a check, and the readings listed above. Readings are taken when you tap Start, Finish match or Run the check, and, on Android, about every 45 seconds while match protection is switched on (you see a notification the whole time).</li>
+  <li><strong>Organizers:</strong> email address and password for the login CODEx creates for your organization, and the tournaments, codes, bans and decisions you make in the app.</li>
+  <li>We do not collect precise or approximate location, contacts, browsing history, health, financial or payment data.</li>
+</ul>
+
+<h2 id="use">How we use it</h2>
+<ul>
+  <li>To decide on our server whether a phone is clear, needs a second look, or must not be used in a match.</li>
+  <li>To show that result and its reasons to the organizer of the tournament you joined.</li>
+  <li>To enforce bans an organizer sets on a PUBG ID or a phone within their organization.</li>
+  <li>To protect the service from abuse (rate limits, one-time codes).</li>
+</ul>
+<p>The legal basis is your consent, which you give in the app before your first check, and our legitimate interest in keeping competitions fair and the service secure. You can withdraw consent at any time by leaving the tournament and uninstalling the app.</p>
+
+<h2 id="share">Who sees it</h2>
+<ul>
+  <li><strong>The organizer of the tournament you join</strong> sees your results and their reasons. Other organizations never see them.</li>
+  <li><strong>Service providers that process data for us:</strong> Supabase (database and server hosting, servers in Mumbai, India) and Google (Play Integrity checks on Android). They may only use it to provide their service to us.</li>
+  <li>We do not sell personal data, and we do not share it for advertising.</li>
+  <li>We may disclose data if the law requires it.</li>
+</ul>
+<p>All data is sent over encrypted connections (HTTPS). Access to stored data is limited by organization.</p>
+
+<h2 id="keep">How long we keep it</h2>
+<ul>
+  <li>Check results and readings: deleted automatically after 90 days.</li>
+  <li>Tournaments and their player lists: deleted 90 days after the tournament ends.</li>
+  <li>Bans: kept until the organizer removes them.</li>
+  <li>Organizer accounts: kept while the organization uses CODExACS.</li>
+</ul>
+
+<h2 id="rights">Your rights</h2>
+<p>You can ask us for a copy of your data, to correct it, or to delete it, and you can object to its use. Email us from the address below with your PUBG character ID and the tournament name; we answer within 30 days. If you are in the European Union, you can also complain to your local data protection authority.</p>
+<p>CODExACS is meant for players aged 13 and over. We do not knowingly collect data from children under 13.</p>
+
+<h2 id="contact">Contact</h2>
+<p>CODEx Esports<br>Email: <a href="mailto:wasiqgoli8@gmail.com">wasiqgoli8@gmail.com</a> (wasiqgoli8@gmail.com)</p>
+<p class="small">CODExACS is an independent tool and is not affiliated with, endorsed by or connected to Krafton, Tencent or PUBG Mobile. We will post any change to this policy on this page with a new effective date.</p>
+</main>
+</body>
+</html>
