@@ -57,10 +57,10 @@ html{scroll-padding-top:24px}
   <thead><tr><th>What</th><th>Read by CODExACS?</th><th>Why</th></tr></thead>
   <tbody>
     <tr><td>Player name and PUBG character ID you type in</td><td>Yes</td><td>So the organizer knows whose phone was checked</td></tr>
-    <tr><td>Phone security state (root, jailbreak, emulator, debugging, developer settings, connected controllers, screen casting, apps drawing over the screen)</td><td>Yes, during a check</td><td>To detect cheating tools</td></tr>
-    <tr><td>Whether specific named apps are installed (cheat, root, cloner and key-mapper tools, and the PUBG game itself with its version and signature)</td><td>Yes, from a fixed list only</td><td>To detect cheating tools and modified games</td></tr>
+    <tr><td>Device security signals</td><td>Yes, during a check</td><td>To decide if the phone can be used in the match</td></tr>
+    <tr><td>Whether apps on a fixed private list are installed, and whether the installed game is genuine</td><td>Yes, from that list only</td><td>To decide if the phone can be used in the match</td></tr>
     <tr><td>A one-way scrambled phone identifier and the phone model</td><td>Yes</td><td>To spot one phone used by several players, and enforce bans</td></tr>
-    <tr><td>Google Play Integrity result (Android)</td><td>Yes</td><td>Google's confirmation that the phone and app are genuine</td></tr>
+    <tr><td>A genuineness result from Google (Android)</td><td>Yes</td><td>To confirm the phone and this app were not tampered with</td></tr>
     <tr class="no"><td>Messages, photos, files, contacts, passwords, location, microphone, camera</td><td>Never</td><td></td></tr>
     <tr class="no"><td>Anything inside PUBG or any other app, or a full list of your apps</td><td>Never</td><td></td></tr>
     <tr class="no"><td>Advertising or tracking across other apps and websites</td><td>Never</td><td></td></tr>
@@ -69,7 +69,7 @@ html{scroll-padding-top:24px}
 
 <h2 id="collect">What we collect</h2>
 <ul>
-  <li><strong>Players:</strong> the name and PUBG character ID you enter when you join a tournament or run a check, and the readings listed above. Readings are taken when you tap Start, Finish match or Run the check, and, on Android, about every 45 seconds while match protection is switched on (you see a notification the whole time).</li>
+  <li><strong>Players:</strong> the name and PUBG character ID you enter when you join a tournament or run a check, and the readings listed above. Readings are taken when you tap Start, Finish match or Run the check, and, on Android, regularly while match protection is switched on (you see a notification the whole time).</li>
   <li><strong>Organizers:</strong> email address and password for the login CODEx creates for your organization, and the tournaments, codes, bans and decisions you make in the app.</li>
   <li>We do not collect precise or approximate location, contacts, browsing history, health, financial or payment data.</li>
 </ul>
@@ -79,7 +79,7 @@ html{scroll-padding-top:24px}
   <li>To decide on our server whether a phone is clear, needs a second look, or must not be used in a match.</li>
   <li>To show that result and its reasons to the organizer of the tournament you joined.</li>
   <li>To enforce bans an organizer sets on a PUBG ID or a phone within their organization.</li>
-  <li>To protect the service from abuse (rate limits, one-time codes).</li>
+  <li>To protect the service from abuse.</li>
 </ul>
 <p>The legal basis is your consent, which you give in the app before your first check, and our legitimate interest in keeping competitions fair and the service secure. You can withdraw consent at any time by leaving the tournament and uninstalling the app.</p>
 
